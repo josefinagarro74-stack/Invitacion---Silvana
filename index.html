@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mis 54 - Invitación</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- PORTADA -->
+    <header class="portada" id="inicio">
+
+        <div class="portada-contenido">
+
+            <p class="subtitulo">UNA NOCHE PARA RECORDAR</p>
+
+            <p class="mis-quince">Mis 54 años</p>
+
+            <h1 id="nombrePortada">Silvana</h1>
+
+            <div class="decoracion">✦</div>
+
+            <p class="fecha-portada" id="fechaPortada">
+                FECHA DEL EVENTO
+            </p>
+
+            <button id="botonAbrir">
+                ABRIR INVITACIÓN ↓
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO DE LA INVITACIÓN -->
+    <main id="invitacion" class="oculto">
+
+
+        <!-- BIENVENIDA -->
+        <section class="seccion bienvenida">
+
+            <p class="subtitulo">CON MUCHA ALEGRÍA</p>
+
+            <h2>
+                Quiero compartir
+                <br>
+                <em>este momento</em>
+                con vos
+            </h2>
+
+            <p class="texto">
+                Hay momentos que se vuelven inolvidables
+                cuando los compartimos con las personas
+                que queremos.
+
+                Me encantaría que seas parte de esta
+                noche tan especial.
+            </p>
+
+            <p class="firma" id="nombreFirma">
+                Silvana
+            </p>
+
+        </section>
+
+
+        <!-- CUENTA REGRESIVA -->
+        <section class="seccion cuenta-regresiva">
+
+            <p class="subtitulo">
+                LA CUENTA REGRESIVA COMENZÓ
+            </p>
+
+            <h2>Falta muy poco</h2>
+
+            <div class="contador">
+
+                <div class="contador-item">
+                    <span id="dias">00</span>
+                    <p>DÍAS</p>
+                </div>
+
+                <div class="contador-item">
+                    <span id="horas">00</span>
+                    <p>HORAS</p>
+                </div>
+
+                <div class="contador-item">
+                    <span id="minutos">00</span>
+                    <p>MINUTOS</p>
+                </div>
+
+                <div class="contador-item">
+                    <span id="segundos">00</span>
+                    <p>SEGUNDOS</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN DEL EVENTO -->
+        <section class="seccion evento">
+
+            <p class="subtitulo">RESERVÁ LA FECHA</p>
+
+            <h2>La celebración</h2>
+
+            <div class="tarjeta-evento">
+
+                <div class="decoracion">✧</div>
+
+                <p class="etiqueta">CUÁNDO</p>
+
+                <h3 id="fechaEvento">
+                    Martes 8 de Diciembre
+                </h3>
+
+                <p id="horarioEvento">
+                    17 hs
+                </p>
+
+                <hr>
+
+                <p class="etiqueta">DÓNDE</p>
+
+                <h3 id="salonEvento">
+                    Mi casa
+                </h3>
+
+                <p id="direccionEvento">
+                    Deoclesio Garcia 364 - Timbre 3
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CONFIRMACIÓN -->
+        <section class="seccion confirmacion">
+
+            <p class="subtitulo">
+                TU PRESENCIA ES LO MÁS IMPORTANTE
+            </p>
+
+            <h2>¿Me acompañás?</h2>
+
+            <p class="texto">
+                Confirmá tu asistencia completando
+                estos datos.
+            </p>
+
+            <form id="formulario">
+
+                <label for="nombreInvitado">
+                    Tu nombre
+                </label>
+
+                <input
+                    type="text"
+                    id="nombreInvitado"
+                    placeholder="Escribí tu nombre"
+                    required
+                >
+
+                <label for="asistencia">
+                    ¿Vas a asistir?
+                </label>
+
+                <select id="asistencia" required>
+
+                    <option value="">
+                        Seleccioná una opción
+                    </option>
+
+                    <option value="Sí, voy">
+                        ¡Sí, voy!
+                    </option>
+
+                    <option value="No puedo asistir">
+                        No puedo asistir
+                    </option>
+
+                </select>
+
+                <label for="cantidad">
+                    Cantidad de personas
+                </label>
+
+                <input
+                    type="number"
+                    id="cantidad"
+                    min="1"
+                    max="10"
+                    value="1"
+                    required
+                >
+
+                <button type="submit">
+                    CONFIRMAR ASISTENCIA ↗
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ÁLBUM DE FOTOS -->
+        <section class="seccion album">
+
+            <p class="subtitulo">
+                COMPARTAMOS RECUERDOS
+            </p>
+
+            <h2>Quiero ver tus fotos</h2>
+
+            <p class="texto">
+                Durante la fiesta, sacá fotos y
+                compartilas en nuestro álbum.
+            </p>
+
+            <a href="#" id="enlaceAlbum" target="_blank">
+                SUBIR MIS FOTOS ↗
+            </a>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <footer class="pie">
+
+            <div class="decoracion">✦</div>
+
+            <p>Con cariño,</p>
+
+            <h2 id="nombreFinal">
+                Nombre
+            </h2>
+
+            <p>¡Te espero!</p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
